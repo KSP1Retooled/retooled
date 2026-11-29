@@ -24,7 +24,7 @@ body:
     validations:
       required: true
 
-  - type: input
+  - type: upload
     id: ksp-log
     attributes:
       label: KSP.log

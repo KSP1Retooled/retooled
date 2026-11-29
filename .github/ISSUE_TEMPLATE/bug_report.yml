@@ -28,7 +28,7 @@ body:
         3. The ship explodes.
         4. ..
 
-  - type: input
+  - type: upload
     id: ksp-log
     attributes:
       label: KSP.log
