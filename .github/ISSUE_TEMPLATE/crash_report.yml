@@ -5,7 +5,7 @@ type: "Bug"
 body:
   - type: markdown
     attributes:
-      value: |
+      value: >-
         So your game crashed. We try to fix these! You'll need to gather some
         stuff to help us figure this out.
 
