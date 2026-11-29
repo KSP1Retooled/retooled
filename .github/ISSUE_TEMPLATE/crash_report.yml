@@ -1,0 +1,56 @@
+name: My KSP Crashed
+description: The game crashed, froze, or closed unexpectedly.
+labels: ["crash"]
+type: "Bug"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        So your game crashed. We try to fix these! You'll need to gather some
+        stuff to help us figure this out.
+
+  - type: textarea
+    id: activity
+    attributes:
+      label: What were you doing when KSP crashed?
+      description: |
+        Be as detailed as you can. We can sometimes fix the crash just off logs
+        and dumps but the more info we have to go on the better our chance of
+        fixing stuff.
+        
+        Things that will help (if applicable):
+        * The craft file for the ship that is broken.
+        * A save file that can reproduce the issue.
+    validations:
+      required: true
+
+  - type: input
+    id: ksp-log
+    attributes:
+      label: KSP.log
+      description: >-
+        Include the KSP.log written by the game when you crashed.
+        Not sure where to find it? See [JonnyOThan's guide](https://gist.github.com/JonnyOThan/04c2074b56f78e56d115621effee30f9).
+        If it is too large to add to github you can zip it up first.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Other Logs
+      description: |
+        Drag and drop these files here to attach them:
+        - **Player.log**
+        - **error.log** and **crash.dmp**, if the game produced a crash folder
+
+        Not sure where to find them? See [JonnyOThan's guide](https://gist.github.com/JonnyOThan/04c2074b56f78e56d115621effee30f9).
+        If they are too large to add to github you can zip them up first.
+    validations:
+      required: true
+
+  - type: textarea
+    id: other
+    attributes:
+      label: Other Info
+      description: Anything else that might be relevant to the report.

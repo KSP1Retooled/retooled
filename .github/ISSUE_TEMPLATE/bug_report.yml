@@ -1,0 +1,46 @@
+name: Bug Report
+description: Something in the game isn't behaving the way it should.
+labels: ["bug"]
+type: "Bug"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        So you've found something that doesn't seem to be working right.
+        We try to fix that! We will need some info first though.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the issue
+      description: |
+        What is broken? Be as detailed as you can so we can reproduce it.
+
+        Things that will help (if applicable):
+        * Screenshots showing the issue.
+        * The craft file for the ship that is broken.
+        * A save file that can reproduce the issue.
+      placeholder: |
+        My ship explodes when I turn to the left.
+
+        1. Launch the attached ship.
+        2. Turn right.
+        3. The ship explodes.
+        4. ..
+
+  - type: input
+    id: ksp-log
+    attributes:
+      label: KSP.log
+      description: >-
+        Include the KSP.log for when you saw the bug.
+        Not sure where to find it? See [JonnyOThan's guide](https://gist.github.com/JonnyOThan/04c2074b56f78e56d115621effee30f9).
+        If it is too large to add to github you can zip it up first.
+    validations:
+      required: true
+
+  - type: textarea
+    id: other
+    attributes:
+      label: Other Info
+      description: Anything else that might be relevant to the report.
