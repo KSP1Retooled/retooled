@@ -7,6 +7,7 @@ source.
 
 * Want to install Retooled? [Download the launcher](https://github.com/KSP1Retooled/launcher/releases).
 * Running into an issue? [Make a bug report](https://github.com/KSP1Retooled/retooled/issues).
+* Want to learn more about Retooled? [View the documentation](https://ksp1retooled.github.io/features/).
 
 This repository is the public issue tracker for KSP Retooled. It also hosts the
 public release artifacts, though you will need to launcher in order to install
