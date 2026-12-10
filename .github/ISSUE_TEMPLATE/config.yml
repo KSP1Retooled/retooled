@@ -1,1 +1,6 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Launcher Issue
+    url: https://github.com/KSP1Retooled/launcher/issues/new/choose
+    about: >-
+      Issues with the launcher should be filed over in the launcher repository.
