@@ -38,7 +38,7 @@ jobs:
                   "url": "https://github.com/KSP1Retooled/retooled/releases.atom",
                   "output": "retooled-minor.xml",
                   "include_id_regex": ["alpha", "rc"],
-                  "exclude_id_regex": [],
+                  "exclude_id_regex": []
                 }
               ]
             }
