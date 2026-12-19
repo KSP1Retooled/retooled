@@ -24,6 +24,7 @@ jobs:
           {
             "event_type": "release_published",
             "client_payload": {
+              "repository": "retooled",
               "feeds": [
                 {
                   "name": "retooled-major",
@@ -38,7 +39,6 @@ jobs:
                   "output": "retooled-minor.xml",
                   "include_id_regex": ["alpha", "rc"],
                   "exclude_id_regex": [],
-                  "allow_empty": true
                 }
               ]
             }
